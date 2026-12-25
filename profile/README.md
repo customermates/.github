@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Open-source CRM for people and AI agents.</b><br>Built for agents. Designed for people.</p>
+<p align="center"><b>Source-available CRM for people and AI agents.</b><br>Built for agents. Designed for people.</p>
 
 <p align="center">
   <a href="https://customermates.com">Website</a> ·
